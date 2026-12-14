@@ -1,20 +1,20 @@
-# 🎮 Jokenpô - Pedra, Papel e Tesoura
+# 🐍 Jokenpô - Pedra, Papel e Tesoura
 
 Um jogo clássico de Pedra, Papel e Tesoura, desenvolvido em Python para ser executado diretamente no terminal.
 
 O projeto permite jogar contra o computador (CPU), que realiza suas escolhas aleatoriamente.
 
 ## 📌 Funcionalidades
-🎮 Menu inicial interativo.
-👤 Modo Jogador 1 vs CPU.
-🤖 Escolhas aleatórias do computador.
-✊ Pedra, papel e tesoura como opções de jogada.
-🏆 Identificação automática do vencedor ou empate.
-🔄 Opção para jogar novamente.
-🏠 Opção para voltar ao menu inicial.
-🚪 Opção para encerrar o jogo.
-⚠️ Validação das escolhas do jogador.
-🛠️ Tecnologias utilizadas
+- Menu inicial interativo.
+- Modo Jogador 1 vs CPU.
+- Escolhas aleatórias do computador.
+- Pedra, papel e tesoura como opções de jogada.
+- Identificação automática do vencedor ou empate.
+- Opção para jogar novamente.
+- Opção para voltar ao menu inicial.
+- Opção para encerrar o jogo.
+- Validação das escolhas do jogador.
+- Tecnologias utilizadas
 
 ## O projeto foi desenvolvido utilizando:
 
