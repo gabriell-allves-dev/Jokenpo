@@ -42,3 +42,10 @@ Entrada e saída de dados (`input` e `print`).
 Utilização de módulos nativos.
 Manipulação de strings.
 Lógica de programação.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
